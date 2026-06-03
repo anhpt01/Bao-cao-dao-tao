@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Báo cáo Đào tạo T5 + Kế hoạch T6/2026 — Scots English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Monda:wght@400;700&family=Work+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{
+  --blue:#134C81; --blue-deep:#0d3b66; --teal:#30BDA5; --teal-soft:#5fd0bd;
+  --orange:#F04F32; --amber:#FCB316; --coral:#A3DCE7; --violet:#5F259F;
+  --ink:#0f2238; --muted:#5b7088; --line:#e3eaf2; --bg:#f4f8fc; --card:#ffffff;
+  --shadow:0 4px 20px rgba(19,76,129,.08); --shadow-lg:0 12px 40px rgba(19,76,129,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Work Sans',sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;
+  background-image:radial-gradient(circle at 12% 8%,rgba(48,189,165,.06),transparent 35%),radial-gradient(circle at 88% 20%,rgba(19,76,129,.06),transparent 40%);}
+h1,h2,h3,.display{font-family:'Monda',sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1180px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand-tag{font-family:'Monda';font-weight:700;color:var(--blue);font-size:15px;letter-spacing:.5px;display:flex;align-items:center;gap:9px}
+.brand-dot{width:11px;height:11px;border-radius:3px;background:var(--teal);box-shadow:0 0 0 4px rgba(48,189,165,.18)}
+.nav-links{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+.nav-links a{font-size:13px;font-weight:600;color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:20px;transition:.2s;white-space:nowrap}
+.nav-links a:hover{color:var(--blue);background:rgba(19,76,129,.07)}
+
+/* HERO */
+header{background:linear-gradient(135deg,var(--blue-deep),var(--blue) 55%,#1a5fa0);color:#fff;padding:54px 0 64px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-80px;top:-80px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(48,189,165,.35),transparent 70%)}
+header .wrap{position:relative;z-index:2}
+.eyebrow{font-weight:700;letter-spacing:3px;font-size:12px;text-transform:uppercase;color:var(--teal-soft);margin-bottom:14px}
+header h1{font-size:clamp(34px,5.5vw,62px);font-weight:700;line-height:1.02;letter-spacing:-1px}
+.period-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.period{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:14px 20px;backdrop-filter:blur(6px)}
+.period small{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;opacity:.75}
+.period b{font-family:'Monda';font-size:21px}
+.period.t6 b{color:var(--teal-soft)}
+.goals{margin-top:30px;display:flex;gap:10px;flex-wrap:wrap}
+.goal{display:flex;align-items:center;gap:8px;font-size:13.5px;background:rgba(255,255,255,.08);padding:8px 14px;border-radius:30px}
+.goal i{color:var(--teal-soft);font-style:normal;font-weight:800}
+
+/* SECTIONS */
+section{padding:54px 0;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+.sec-num{flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;font-family:'Monda';font-weight:700;font-size:19px}
+.sec-head h2{font-size:clamp(22px,3vw,30px);color:var(--blue);line-height:1.15}
+.sec-head p{color:var(--muted);font-size:14px;margin-top:2px}
+
+/* CARDS */
+.grid{display:grid;gap:18px}
+.cards-5{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.card{background:var(--card);border-radius:18px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.card .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+.card h3{font-size:15px;color:var(--blue);margin-bottom:6px;font-family:'Work Sans';font-weight:700}
+.card p{font-size:13.5px;color:var(--muted)}
+.bg-blue{background:rgba(19,76,129,.1);color:var(--blue)} .bg-teal{background:rgba(48,189,165,.16);color:#138a76}
+.bg-orange{background:rgba(240,79,50,.12);color:var(--orange)} .bg-amber{background:rgba(252,179,22,.16);color:#b97f06}
+.bg-violet{background:rgba(95,37,159,.12);color:var(--violet)}
+
+/* HIGHLIGHT BAR */
+.highlight{background:linear-gradient(100deg,rgba(48,189,165,.14),rgba(19,76,129,.08));border:1px solid rgba(48,189,165,.3);border-radius:16px;padding:20px 26px;display:flex;align-items:center;gap:16px;font-size:16px;font-weight:500;margin-top:26px}
+.highlight b{color:var(--blue);font-family:'Monda'}
+.highlight .big{font-family:'Monda';font-size:34px;font-weight:700;color:var(--teal);line-height:1}
+
+/* STAT NUMBERS */
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.stat{background:var(--card);border-radius:16px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line);text-align:center}
+.stat .num{font-family:'Monda';font-weight:700;font-size:40px;color:var(--blue);line-height:1}
+.stat .lbl{font-size:13px;color:var(--muted);margin-top:6px}
+.stat.accent .num{color:var(--teal)}
+
+/* CHART */
+.chart-wrap{background:var(--card);border-radius:20px;padding:26px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.chart-box{position:relative;height:360px}
+.chart-box.tall{height:420px}
+.chart-title{font-family:'Monda';font-weight:700;color:var(--blue);font-size:18px;margin-bottom:4px}
+.chart-sub{font-size:13px;color:var(--muted);margin-bottom:18px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+
+/* PROJECT CARDS */
+.proj{background:var(--card);border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden;margin-bottom:16px}
+.proj-head{display:flex;align-items:center;gap:16px;padding:18px 22px;cursor:pointer;transition:.2s}
+.proj-head:hover{background:#f8fbfe}
+.proj-no{flex:0 0 auto;width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--blue),#1a5fa0);color:#fff;display:grid;place-items:center;font-family:'Monda';font-weight:700;font-size:18px}
+.proj-title{flex:1}
+.proj-title b{font-family:'Monda';font-size:16px;color:var(--ink);display:block}
+.proj-title span{font-size:12.5px;color:var(--muted)}
+.chev{transition:.3s;color:var(--blue);font-size:20px}
+.proj.open .chev{transform:rotate(180deg)}
+.proj-body{display:grid;grid-template-columns:1fr 1fr;gap:0;max-height:0;overflow:hidden;transition:max-height .4s ease}
+.proj.open .proj-body{max-height:700px}
+.col{padding:20px 22px}
+.col.t5{background:rgba(48,189,165,.06);border-top:1px solid var(--line)}
+.col.t6{background:rgba(240,79,50,.05);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.col h4{font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:7px}
+.col.t5 h4{color:#138a76} .col.t6 h4{color:var(--orange)}
+.col ul{list-style:none}
+.col li{font-size:13.5px;padding:5px 0 5px 22px;position:relative;color:#36475a}
+.col.t5 li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.col.t6 li::before{content:"→";position:absolute;left:0;color:var(--orange);font-weight:800}
+@media(max-width:680px){.proj-body{grid-template-columns:1fr}.col.t6{border-left:none}}
+
+/* TABLE */
+.tbl-wrap{overflow-x:auto;border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;min-width:480px}
+th,td{padding:12px 16px;text-align:center;border-bottom:1px solid var(--line)}
+th{background:var(--blue);color:#fff;font-weight:600;font-family:'Monda';font-size:13px}
+td:first-child,th:first-child{text-align:left;font-weight:700;color:var(--blue)}
+tbody tr:hover{background:#f0f7fc}
+.pill{display:inline-block;padding:2px 9px;border-radius:20px;font-size:12px;font-weight:700}
+.p-ok{background:rgba(48,189,165,.18);color:#0f7a67} .p-warn{background:rgba(252,179,22,.2);color:#a86f00} .p-low{background:rgba(240,79,50,.15);color:#c23010}
+
+/* FUNNEL */
+.funnel{display:flex;flex-direction:column;gap:10px;align-items:center}
+.fn{color:#fff;border-radius:10px;padding:16px;text-align:center;transition:.3s;box-shadow:var(--shadow)}
+.fn b{font-family:'Monda';font-size:26px;display:block;line-height:1}
+.fn span{font-size:12.5px;opacity:.92}
+.fn:hover{transform:scale(1.03)}
+
+/* MINI KPI grid */
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}
+.mini{background:var(--card);border-radius:14px;padding:18px;box-shadow:var(--shadow);border:1px solid var(--line);text-align:center}
+.mini .v{font-family:'Monda';font-weight:700;font-size:26px;color:var(--blue)}
+.mini .v.teal{color:var(--teal)}
+.mini .k{font-size:12px;color:var(--muted);margin-top:4px}
+
+/* FOOTER */
+footer{background:linear-gradient(120deg,var(--blue-deep),var(--blue));color:#fff;text-align:center;padding:46px 22px;margin-top:30px}
+footer .slogan{font-family:'Monda';font-weight:700;font-size:clamp(20px,3.5vw,30px);letter-spacing:.5px}
+footer .teal{color:var(--teal-soft)}
+footer p{opacity:.85;margin-top:10px;font-size:14px}
+footer .meta{margin-top:22px;font-size:12px;opacity:.6}
+
+.reveal{opacity:0;transform:translateY(24px);transition:.6s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand-tag"><span class="brand-dot"></span>SCOTS ENGLISH · PHÒNG ĐÀO TẠO</div>
+    <div class="nav-links">
+      <a href="#tongquan">Tổng quan</a>
+      <a href="#nguonluc">Nguồn lực</a>
+      <a href="#duan">5 Dự án</a>
+      <a href="#vanhanh">Vận hành</a>
+      <a href="#vung">Theo vùng</a>
+      <a href="#hoinhap">Hội nhập</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Báo cáo & Kế hoạch Đào tạo</div>
+    <h1>Báo cáo + Kế hoạch<br>Đào tạo 2026</h1>
+    <div class="period-row">
+      <div class="period"><small>Báo cáo đào tạo</small><b>Tháng 05 / 2026</b></div>
+      <div class="period t6"><small>Kế hoạch đào tạo</small><b>Tháng 06 / 2026</b></div>
+    </div>
+    <div class="goals">
+      <div class="goal"><i>●</i> Hoạt động trọng điểm T5</div>
+      <div class="goal"><i>●</i> Kết quả vận hành T5</div>
+      <div class="goal"><i>●</i> Kế hoạch trọng tâm T6</div>
+      <div class="goal"><i>●</i> Xu hướng L&D: Skills-based Onboarding</div>
+    </div>
+  </div>
+</header>
+
+<!-- TỔNG QUAN -->
+<section id="tongquan">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-num">★</div><div><h2>Tổng quan tháng 5</h2><p>Những chỉ dấu nổi bật của hoạt động đào tạo</p></div></div>
+    <div class="grid cards-5">
+      <div class="card reveal"><div class="ico bg-blue">🚀</div><div class="num" style="font-family:'Monda';font-size:34px;color:var(--blue);line-height:1;margin-bottom:4px">5/5</div><h3>Dự án chiến lược</h3><p>Đúng tiến độ</p></div>
+      <div class="card reveal"><div class="ico bg-teal">👥</div><h3>Vận hành đào tạo</h3><p>Diễn ra ổn định, liên tục</p></div>
+      <div class="card reveal"><div class="ico bg-amber">⭐</div><h3>Điểm sáng</h3><p>KNL + EC60 + AF60 hoàn thành các milestone quan trọng</p></div>
+      <div class="card reveal"><div class="ico bg-orange">🤝</div><h3>Cần phối hợp</h3><p>Dự án trọng điểm T6 · Đốc thúc Gamification · Đẩy mạnh E-learning</p></div>
+      <div class="card reveal"><div class="ico bg-violet">📊</div><div class="num" style="font-family:'Monda';font-size:34px;color:var(--violet);line-height:1;margin-bottom:4px">50%</div><h3>Nguồn lực T5</h3><p>Dành cho 5 dự án chiến lược</p></div>
+    </div>
+    <div class="highlight reveal"><span class="big">50%</span><span>nguồn lực tháng 5 được đầu tư cho <b>5 dự án chiến lược</b> nhằm tạo thay đổi dài hạn cho hệ thống.</span></div>
+  </div>
+</section>
+
+<!-- NGUỒN LỰC -->
+<section id="nguonluc">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-num">1</div><div><h2>PĐT đầu tư nguồn lực vào đâu?</h2><p>Phân bổ nguồn lực theo nhóm công việc — T5/2026</p></div></div>
+    <div class="split">
+      <div class="chart-wrap reveal">
+        <div class="chart-title">Phân bổ 100% nguồn lực</div>
+        <div class="chart-sub">Di chuột vào từng phần để xem chi tiết · nhấp chú thích để ẩn/hiện</div>
+        <div class="chart-box"><canvas id="donut"></canvas></div>
+      </div>
+      <div class="chart-wrap reveal">
+        <div class="chart-title">Xếp hạng theo % nguồn lực</div>
+        <div class="chart-sub">9 nhóm công việc chính trong tháng</div>
+        <div class="chart-box"><canvas id="resBar"></canvas></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 DỰ ÁN -->
+<section id="duan">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-num">2</div><div><h2>Dự án trọng điểm — Hoàn thiện T5 & Kế hoạch T6</h2><p>Nhấp vào từng dự án để mở rộng · <span style="color:#138a76;font-weight:700">✓ Hoàn thiện T5</span> &nbsp; <span style="color:var(--orange);font-weight:700">→ Kế hoạch T6 (cần phối hợp)</span></p></div></div>
+    <div id="projects"></div>
+  </div>
+</section>
+
+<!-- VẬN HÀNH -->
+<section id="vanhanh">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-num">3</div><div><h2>Kết quả vận hành tháng 5</h2><p>Gamification CK English — điểm sáng sau 3 tuần triển khai</p></div></div>
+    <div class="stat-row reveal" style="margin-bottom:26px">
+      <div class="stat"><div class="num" data-count="9">0</div><div class="lbl">game</div></div>
+      <div class="stat"><div class="num" data-count="587">0</div><div class="lbl">người tham gia</div></div>
+      <div class="stat"><div class="num" data-count="8997">0</div><div class="lbl">lượt chơi</div></div>
+      <div class="stat accent"><div class="num"><span data-count="64">0</span>→<span data-count="70">0</span>%</div><div class="lbl">tỷ lệ hoàn thành bài test tuần (+6đ%)</div></div>
+    </div>
+
+    <div class="split">
+      <div class="chart-wrap reveal">
+        <div class="chart-title">Đào tạo nội bộ & vận hành (T5)</div>
+        <div class="chart-sub">Khối lượng và chất lượng đào tạo nội bộ</div>
+        <div class="mini-grid">
+          <div class="mini"><div class="v" data-count="27">0</div><div class="k">lớp nội bộ</div></div>
+          <div class="mini"><div class="v" data-count="450">0</div><div class="k">lượt học viên</div></div>
+          <div class="mini"><div class="v teal">4.87/4.89/4.90</div><div class="k">NPS / GV / TC</div></div>
+          <div class="mini"><div class="v">42/45</div><div class="k">Trực Success (TB 4.78)</div></div>
+          <div class="mini"><div class="v">44/58</div><div class="k">HV Zoom (76% HT)</div></div>
+          <div class="mini"><div class="v">42</div><div class="k">biểu mẫu thu thập</div></div>
+        </div>
+      </div>
+      <div class="chart-wrap reveal">
+        <div class="chart-title">Order số hóa T5/2026</div>
+        <div class="chart-sub">08 tài liệu / bài test hoàn thành số hóa</div>
+        <div class="chart-box" style="height:300px"><canvas id="digit"></canvas></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THEO VÙNG -->
+<section id="vung">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-num">4</div><div><h2>Kết quả làm bài test theo vùng</h2><p>Tuần 1 → Tuần 3 · đường ngạch <b style="color:var(--orange)">70%</b> là mốc mục tiêu</p></div></div>
+    <div class="chart-wrap reveal" style="margin-bottom:22px">
+      <div class="chart-title">Diễn biến theo tuần — 7 vùng</div>
+      <div class="chart-sub">Nhấp tên vùng ở chú thích để ẩn/hiện đường · di chuột để xem giá trị</div>
+      <div class="chart-box tall"><canvas id="regionLine"></canvas></div>
+    </div>
+    <div class="tbl-wrap reveal">
+      <table>
+        <thead><tr><th>Vùng</th><th>Tuần 1</th><th>Tuần 2</th><th>Tuần 3</th><th>Nhận định</th></tr></thead>
+        <tbody id="regionTbl"></tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;color:var(--muted);margin-top:14px;font-style:italic">⚠️ Cứ 100 người lại có hơn 30 người không chơi games, không làm test, không khắc sâu kiến thức sản phẩm CK.</p>
+  </div>
+</section>
+
+<!-- HỘI NHẬP -->
+<section id="hoinhap">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-num">5</div><div><h2>Hội nhập tân binh — E-learning</h2><p>Tiến độ hoàn thành lộ trình</p></div></div>
+    <div class="split">
+      <div class="chart-wrap reveal">
+        <div class="chart-title">Phễu hoàn thành lộ trình</div>
+        <div class="chart-sub">Từ tham gia → hoàn thành</div>
+        <div class="funnel">
+          <div class="fn" style="background:var(--blue);width:100%"><b data-count="57">0</b><span>học viên tham gia E-learning</span></div>
+          <div class="fn" style="background:#1f6fb0;width:72%"><b data-count="16">0</b><span>hoàn thành lộ trình</span></div>
+          <div class="fn" style="background:var(--teal);width:48%"><b><span data-count="28">0</span>%</b><span>tỷ lệ hoàn thành</span></div>
+        </div>
+      </div>
+      <div class="chart-wrap reveal">
+        <div class="chart-title">So sánh tiến độ hoàn thành</div>
+        <div class="chart-sub">E-learning vs các kênh đào tạo khác</div>
+        <div class="chart-box" style="height:300px"><canvas id="hoinhapBar"></canvas></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="slogan">Giữ nhịp nền tảng — <span class="teal">Tăng năng lực</span> — Bứt phá 2026!</div>
+  <p>Thành công của các dự án phụ thuộc vào sự đồng hành của các đơn vị vận hành.</p>
+  <div class="meta">Phòng Đào tạo · Scots English · Báo cáo T5 + Kế hoạch T6/2026</div>
+</footer>
+
+<script>
+const BLUE='#134C81',TEAL='#30BDA5',ORANGE='#F04F32',AMBER='#FCB316',CORAL='#A3DCE7',VIOLET='#5F259F';
+Chart.defaults.font.family="'Work Sans',sans-serif";
+Chart.defaults.color='#5b7088';
+
+/* ---- Resource data ---- */
+const resData=[
+  {l:'Vận hành thường ngày',v:20,c:'#5b7088'},
+  {l:'Hội nhập EC 60 ngày',v:15,c:BLUE},
+  {l:'Gamification sản phẩm CK',v:15,c:ORANGE},
+  {l:'Trao đổi lập KH đào tạo khối HQ',v:15,c:TEAL},
+  {l:'Đào tạo nhóm QL cấp cơ sở',v:10,c:VIOLET},
+  {l:'Quy chế đào tạo',v:10,c:AMBER},
+  {l:'Hội nhập AF 60 ngày',v:5,c:'#1f6fb0'},
+  {l:'Kaizen chương trình hội nhập',v:5,c:'#7bd3c4'},
+  {l:'Khung năng lực khối trung tâm',v:5,c:CORAL},
+];
+new Chart(document.getElementById('donut'),{type:'doughnut',
+  data:{labels:resData.map(d=>d.l),datasets:[{data:resData.map(d=>d.v),backgroundColor:resData.map(d=>d.c),borderWidth:3,borderColor:'#fff',hoverOffset:10}]},
+  options:{cutout:'58%',plugins:{legend:{position:'right',labels:{boxWidth:12,padding:9,font:{size:11}}},
+    tooltip:{callbacks:{label:c=>` ${c.label}: ${c.raw}%`}}}}});
+
+new Chart(document.getElementById('resBar'),{type:'bar',
+  data:{labels:resData.map(d=>d.l),datasets:[{data:resData.map(d=>d.v),backgroundColor:resData.map(d=>d.c),borderRadius:6}]},
+  options:{indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.raw}% nguồn lực`}}},
+    scales:{x:{max:25,ticks:{callback:v=>v+'%'},grid:{color:'#eef3f8'}},y:{ticks:{font:{size:11}},grid:{display:false}}}}});
+
+/* ---- Region test data ---- */
+const regions=[
+  {n:'Vùng 1',d:[68.5,79.3,70.7],note:'Hụt hơi ở T3 (-8.8%)',cls:'p-warn',c:BLUE},
+  {n:'Vùng 3',d:[68.4,70.3,72.8],note:'Duy trì trên mốc 70%',cls:'p-ok',c:TEAL},
+  {n:'Vùng 5',d:[75.8,77.6,73.1],note:'Toàn bộ trên mốc 70%',cls:'p-ok',c:VIOLET},
+  {n:'Vùng 6',d:[52.1,65.3,61.0],note:'Thấp hơn hẳn mốc 70%',cls:'p-low',c:ORANGE},
+  {n:'Vùng 7',d:[55.8,60.5,69.8],note:'Tiếp cận sát mốc 70%',cls:'p-warn',c:AMBER},
+  {n:'Vùng 8',d:[40.6,76.5,77.1],note:'Bứt phá vượt mốc 70%',cls:'p-ok',c:'#1f6fb0'},
+  {n:'VGA',d:[27.3,100,72.7],note:'Biến động mạnh (quy mô nhỏ)',cls:'p-warn',c:'#e07b2a'},
+];
+new Chart(document.getElementById('regionLine'),{type:'line',
+  data:{labels:['Tuần 1','Tuần 2','Tuần 3'],datasets:[
+    ...regions.map(r=>({label:r.n,data:r.d,borderColor:r.c,backgroundColor:r.c,tension:.3,borderWidth:2.5,pointRadius:4,pointHoverRadius:7})),
+    {label:'Mốc 70%',data:[70,70,70],borderColor:ORANGE,borderDash:[6,5],borderWidth:2,pointRadius:0,fill:false}
+  ]},
+  options:{plugins:{legend:{position:'top',labels:{boxWidth:14,padding:11,font:{size:12}}},
+    tooltip:{callbacks:{label:c=>` ${c.dataset.label}: ${c.raw}%`}}},
+    scales:{y:{min:20,max:105,ticks:{callback:v=>v+'%'},grid:{color:'#eef3f8'}},x:{grid:{display:false}}}}});
+
+const tbl=document.getElementById('regionTbl');
+regions.forEach(r=>{tbl.innerHTML+=`<tr><td>${r.n}</td><td>${r.d[0]}%</td><td>${r.d[1]}%</td><td>${r.d[2]}%</td><td><span class="pill ${r.cls}">${r.note}</span></td></tr>`;});
+
+/* ---- Digitization ---- */
+new Chart(document.getElementById('digit'),{type:'doughnut',
+  data:{labels:['Phòng Đào tạo (05)','Phòng TLQM (03)'],datasets:[{data:[5,3],backgroundColor:[BLUE,TEAL],borderWidth:3,borderColor:'#fff'}]},
+  options:{cutout:'62%',plugins:{legend:{position:'bottom',labels:{boxWidth:12,padding:12}},
+    tooltip:{callbacks:{label:c=>` ${c.label}: ${c.raw} tài liệu`}}}}});
+
+/* ---- Hội nhập bar ---- */
+new Chart(document.getElementById('hoinhapBar'),{type:'bar',
+  data:{labels:['E-learning hội nhập','HV Zoom nội bộ','HV E-learning nội bộ'],
+    datasets:[{label:'Tỷ lệ hoàn thành (%)',data:[28,76,28],backgroundColor:[TEAL,BLUE,'#1f6fb0'],borderRadius:8}]},
+  options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.raw}% hoàn thành`}}},
+    scales:{y:{max:100,ticks:{callback:v=>v+'%'},grid:{color:'#eef3f8'}},x:{grid:{display:false},ticks:{font:{size:11}}}}}});
+
+/* ---- Projects ---- */
+const projects=[
+  {t:'EC 60 ngày — Triển khai thí điểm',
+   t5:['Kickoff 22/05: 14/15 tham gia (93%)','Checklist hành vi đã xây dựng','50% tài liệu theo checklist hoàn thành trước 30/05'],
+   t6:['GĐM, GĐV, CM các Vùng đồng hành cùng EC mới','Triển khai thí điểm tháng 6','≥ 80% EC mới vào đúng lộ trình']},
+  {t:'Xây dựng tài liệu AF hiện hữu',
+   t5:['Checklist AF 60 ngày gửi lấy ý kiến KVH ngày 18/5','Phối hợp Khối Vận hành, Phòng TLQM & Khối Trung tâm xây dựng tài liệu'],
+   t6:['Phối hợp Khối Vận hành, MKT, Trung tâm: Tư duy nghề AF, Insight & Painpoint phụ huynh','Phối hợp TLQM, Vận hành, TRM hoàn thiện tài liệu AF 60 ngày']},
+  {t:'Quy chế Đào tạo 2026',
+   t5:['Hoàn thiện phiên bản lần 1','Trình GĐK HCNS góp ý','Điểm mới: Cơ chế cho GVNB · Quy định/cơ chế cho nhân sự tham gia đào tạo'],
+   t6:['Trình & được GĐK HCNS phê duyệt lần 2','Trình TGĐ phê duyệt','Truyền thông & ban hành']},
+  {t:'Combo Quản lý cấp trung',
+   t5:['Xây dựng tài liệu khóa "Chân dung người quản lý"','Triển khai lớp 1 ngày 21/5'],
+   t6:['Triển khai lớp 2 ngày 05/6','Xây dựng tài liệu khóa "Kỹ năng giao việc"','Triển khai đào tạo khóa "Kỹ năng giao việc"']},
+  {t:'Bình dân học vụ — Tư duy dịch vụ "Lấy khách hàng làm trọng tâm"',
+   t5:['Xây dựng 01 Ebook','Xây dựng 01 Bài Test'],
+   t6:['Triển khai đào tạo toàn hệ thống','Tỷ lệ tham gia & hoàn thành bài test ≥ 50%','CBQL phối hợp đốc nhân sự tham gia đầy đủ']},
+];
+const pc=document.getElementById('projects');
+projects.forEach((p,i)=>{
+  const el=document.createElement('div');el.className='proj'+(i===0?' open':'');
+  el.innerHTML=`<div class="proj-head"><div class="proj-no">${i+1}</div>
+    <div class="proj-title"><b>${p.t}</b><span>${p.t5.length} hạng mục T5 · ${p.t6.length} kế hoạch T6</span></div><div class="chev">⌄</div></div>
+    <div class="proj-body">
+      <div class="col t5"><h4>✓ Hoàn thiện trong tháng 5</h4><ul>${p.t5.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+      <div class="col t6"><h4>→ Kế hoạch tháng 6 — cần phối hợp</h4><ul>${p.t6.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+    </div>`;
+  el.querySelector('.proj-head').onclick=()=>el.classList.toggle('open');
+  pc.appendChild(el);
+});
+
+/* ---- Counters + reveal ---- */
+function animate(el){const t=+el.dataset.count;let s=0;const step=t/45;
+  const tick=()=>{s+=step;if(s<t){el.textContent=Math.floor(s).toLocaleString('vi-VN');requestAnimationFrame(tick);}else el.textContent=t.toLocaleString('vi-VN');};tick();}
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(c=>{if(!c.dataset.done){c.dataset.done=1;animate(c);}});io.unobserve(e.target);}});},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(r=>io.observe(r));
+document.querySelectorAll('[data-count]').forEach(c=>{const w=c.closest('.reveal')||c.closest('.stat-row')||c.parentElement;});
+new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('[data-count]').forEach(c=>{if(!c.dataset.done){c.dataset.done=1;animate(c);}});}});},{threshold:.2}).observe(document.getElementById('vanhanh'));
+</script>
+</body>
+</html>
